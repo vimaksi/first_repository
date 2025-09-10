@@ -1,3 +1,5 @@
 hi
 /d/Vika/projects/advanced-git
 Second line in master
+hi egaing 2
+Commit in my_second_branch
